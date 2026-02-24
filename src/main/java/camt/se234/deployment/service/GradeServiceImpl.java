@@ -1,6 +1,6 @@
-package camt.se234.lab10.service;
+package camt.se234.deployment.service;
 
-import camt.se234.lab10.entity.Grade;
+import camt.se234.deployment.entity.Grade;
 import org.springframework.stereotype.Service;
 
 @Service

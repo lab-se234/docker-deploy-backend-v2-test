@@ -1,4 +1,4 @@
-package camt.se234.lab10.service;
+package camt.se234.deployment.service;
 
 
 import org.junit.jupiter.api.Test;

@@ -1,4 +1,4 @@
-package camt.se234.lab10.entity;
+package camt.se234.deployment.entity;
 
 import lombok.Builder;
 import lombok.Data;

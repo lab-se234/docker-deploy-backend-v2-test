@@ -1,0 +1,7 @@
+services:
+  backend:
+    image: ${DOCKER_HUB_USERNAME}/234-deploylab-backend:latest
+    pull_policy: always
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
